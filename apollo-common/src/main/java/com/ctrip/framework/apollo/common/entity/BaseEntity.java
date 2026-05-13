@@ -23,10 +23,10 @@ public abstract class BaseEntity {
   @Id
   @GeneratedValue(strategy = GenerationType.IDENTITY)
   @Column(name = "Id")
-  private long id;
+  private Long id;
 
   @Column(name = "IsDeleted", columnDefinition = "Bit default '0'")
-  protected boolean isDeleted = false;
+  protected Boolean isDeleted = false;
 
   @Column(name = "DataChange_CreatedBy", nullable = false)
   private String dataChangeCreatedBy;
@@ -56,11 +56,11 @@ public abstract class BaseEntity {
     return dataChangeLastModifiedTime;
   }
 
-  public long getId() {
+  public Long getId() {
     return id;
   }
 
-  public boolean isDeleted() {
+  public Boolean isDeleted() {
     return isDeleted;
   }
 
@@ -80,11 +80,11 @@ public abstract class BaseEntity {
     this.dataChangeLastModifiedTime = dataChangeLastModifiedTime;
   }
 
-  public void setDeleted(boolean deleted) {
+  public void setDeleted(Boolean deleted) {
     isDeleted = deleted;
   }
 
-  public void setId(long id) {
+  public void setId(Long id) {
     this.id = id;
   }
 

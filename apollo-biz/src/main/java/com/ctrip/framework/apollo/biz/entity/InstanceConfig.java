@@ -22,10 +22,10 @@ public class InstanceConfig {
   @Id
   @GeneratedValue(strategy = GenerationType.IDENTITY)
   @Column(name = "Id")
-  private long id;
+  private Long id;
 
   @Column(name = "InstanceId")
-  private long instanceId;
+  private Long instanceId;
 
   @Column(name = "ConfigAppId", nullable = false)
   private String configAppId;
@@ -63,19 +63,19 @@ public class InstanceConfig {
     this.dataChangeLastModifiedTime = new Date();
   }
 
-  public long getId() {
+  public Long getId() {
     return id;
   }
 
-  public void setId(long id) {
+  public void setId(Long id) {
     this.id = id;
   }
 
-  public long getInstanceId() {
+  public Long getInstanceId() {
     return instanceId;
   }
 
-  public void setInstanceId(long instanceId) {
+  public void setInstanceId(Long instanceId) {
     this.instanceId = instanceId;
   }
 

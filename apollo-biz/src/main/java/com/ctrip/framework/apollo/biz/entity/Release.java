@@ -40,7 +40,7 @@ public class Release extends BaseEntity {
   private String comment;
 
   @Column(name = "IsAbandoned", columnDefinition = "Bit default '0'")
-  private boolean isAbandoned;
+  private Boolean isAbandoned;
 
   public String getReleaseKey() {
     return releaseKey;
@@ -98,11 +98,11 @@ public class Release extends BaseEntity {
     this.name = name;
   }
 
-  public boolean isAbandoned() {
+  public Boolean isAbandoned() {
     return isAbandoned;
   }
 
-  public void setAbandoned(boolean abandoned) {
+  public void setAbandoned(Boolean abandoned) {
     isAbandoned = abandoned;
   }
 

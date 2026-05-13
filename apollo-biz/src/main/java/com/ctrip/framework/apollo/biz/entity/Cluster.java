@@ -25,7 +25,7 @@ public class Cluster extends BaseEntity implements Comparable<Cluster> {
   private String appId;
 
   @Column(name = "ParentClusterId", nullable = false)
-  private long parentClusterId;
+  private Long parentClusterId;
 
   public String getAppId() {
     return appId;
@@ -43,11 +43,11 @@ public class Cluster extends BaseEntity implements Comparable<Cluster> {
     this.name = name;
   }
 
-  public long getParentClusterId() {
+  public Long getParentClusterId() {
     return parentClusterId;
   }
 
-  public void setParentClusterId(long parentClusterId) {
+  public void setParentClusterId(Long parentClusterId) {
     this.parentClusterId = parentClusterId;
   }
 
@@ -58,14 +58,20 @@ public class Cluster extends BaseEntity implements Comparable<Cluster> {
 
   @Override
   public int compareTo(Cluster o) {
-    if (o == null || getId() > o.getId()) {
+    if (o == null) {
       return 1;
     }
-
-    if (getId() == o.getId()) {
+    Long thisId = getId();
+    Long otherId = o.getId();
+    if (thisId == null && otherId == null) {
       return 0;
     }
-
-    return -1;
+    if (thisId == null) {
+      return -1;
+    }
+    if (otherId == null) {
+      return 1;
+    }
+    return thisId.compareTo(otherId);
   }
 }

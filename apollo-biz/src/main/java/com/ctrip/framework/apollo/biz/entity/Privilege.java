@@ -22,13 +22,13 @@ public class Privilege extends BaseEntity {
   private String privilType;
 
   @Column(name = "NamespaceId")
-  private long namespaceId;
+  private Long namespaceId;
 
   public String getName() {
     return name;
   }
 
-  public long getNamespaceId() {
+  public Long getNamespaceId() {
     return namespaceId;
   }
 
@@ -40,7 +40,7 @@ public class Privilege extends BaseEntity {
     this.name = name;
   }
 
-  public void setNamespaceId(long namespaceId) {
+  public void setNamespaceId(Long namespaceId) {
     this.namespaceId = namespaceId;
   }
 

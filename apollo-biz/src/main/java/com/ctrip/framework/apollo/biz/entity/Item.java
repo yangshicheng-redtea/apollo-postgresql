@@ -17,7 +17,7 @@ import javax.persistence.Table;
 public class Item extends BaseEntity {
 
   @Column(name = "NamespaceId", nullable = false)
-  private long namespaceId;
+  private Long namespaceId;
 
   @Column(name = "key", nullable = false)
   private String key;
@@ -39,7 +39,7 @@ public class Item extends BaseEntity {
     return key;
   }
 
-  public long getNamespaceId() {
+  public Long getNamespaceId() {
     return namespaceId;
   }
 
@@ -55,7 +55,7 @@ public class Item extends BaseEntity {
     this.key = key;
   }
 
-  public void setNamespaceId(long namespaceId) {
+  public void setNamespaceId(Long namespaceId) {
     this.namespaceId = namespaceId;
   }
 

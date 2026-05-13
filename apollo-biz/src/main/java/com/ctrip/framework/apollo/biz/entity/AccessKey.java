@@ -21,7 +21,7 @@ public class AccessKey extends BaseEntity {
   private String secret;
 
   @Column(name = "isEnabled", columnDefinition = "Bit default '0'")
-  private boolean enabled;
+  private Boolean enabled;
 
   public String getAppId() {
     return appId;
@@ -39,11 +39,11 @@ public class AccessKey extends BaseEntity {
     this.secret = secret;
   }
 
-  public boolean isEnabled() {
+  public Boolean isEnabled() {
     return enabled;
   }
 
-  public void setEnabled(boolean enabled) {
+  public void setEnabled(Boolean enabled) {
     this.enabled = enabled;
   }
 

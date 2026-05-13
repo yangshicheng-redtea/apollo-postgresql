@@ -35,7 +35,7 @@ public class AppNamespace extends BaseEntity {
   private String format;
 
   @Column(name = "IsPublic", columnDefinition = "Bit default '0'")
-  private boolean isPublic = false;
+  private Boolean isPublic = false;
 
   @Column(name = "Comment")
   private String comment;
@@ -64,11 +64,11 @@ public class AppNamespace extends BaseEntity {
     this.name = name;
   }
 
-  public boolean isPublic() {
+  public Boolean isPublic() {
     return isPublic;
   }
 
-  public void setPublic(boolean aPublic) {
+  public void setPublic(Boolean aPublic) {
     isPublic = aPublic;
   }
 

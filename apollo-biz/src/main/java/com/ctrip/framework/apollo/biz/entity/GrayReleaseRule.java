@@ -34,7 +34,7 @@ public class GrayReleaseRule extends BaseEntity{
   private Long releaseId;
 
   @Column(name = "BranchStatus", nullable = false)
-  private int branchStatus;
+  private Integer branchStatus;
 
   public String getAppId() {
     return appId;
@@ -84,11 +84,11 @@ public class GrayReleaseRule extends BaseEntity{
     this.releaseId = releaseId;
   }
 
-  public int getBranchStatus() {
+  public Integer getBranchStatus() {
     return branchStatus;
   }
 
-  public void setBranchStatus(int branchStatus) {
+  public void setBranchStatus(Integer branchStatus) {
     this.branchStatus = branchStatus;
   }
 }

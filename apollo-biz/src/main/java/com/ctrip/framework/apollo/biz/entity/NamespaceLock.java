@@ -14,13 +14,13 @@ import javax.persistence.Table;
 public class NamespaceLock extends BaseEntity{
 
   @Column(name = "NamespaceId")
-  private long namespaceId;
+  private Long namespaceId;
 
-  public long getNamespaceId() {
+  public Long getNamespaceId() {
     return namespaceId;
   }
 
-  public void setNamespaceId(long namespaceId) {
+  public void setNamespaceId(Long namespaceId) {
     this.namespaceId = namespaceId;
   }
 }

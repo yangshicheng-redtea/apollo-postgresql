@@ -30,13 +30,13 @@ public class ReleaseHistory extends BaseEntity {
   private String branchName;
 
   @Column(name = "ReleaseId")
-  private long releaseId;
+  private Long releaseId;
 
   @Column(name = "PreviousReleaseId")
-  private long previousReleaseId;
+  private Long previousReleaseId;
 
   @Column(name = "Operation")
-  private int operation;
+  private Integer operation;
 
   @Column(name = "OperationContext", nullable = false)
   private String operationContext;
@@ -73,27 +73,27 @@ public class ReleaseHistory extends BaseEntity {
     this.branchName = branchName;
   }
 
-  public long getReleaseId() {
+  public Long getReleaseId() {
     return releaseId;
   }
 
-  public void setReleaseId(long releaseId) {
+  public void setReleaseId(Long releaseId) {
     this.releaseId = releaseId;
   }
 
-  public long getPreviousReleaseId() {
+  public Long getPreviousReleaseId() {
     return previousReleaseId;
   }
 
-  public void setPreviousReleaseId(long previousReleaseId) {
+  public void setPreviousReleaseId(Long previousReleaseId) {
     this.previousReleaseId = previousReleaseId;
   }
 
-  public int getOperation() {
+  public Integer getOperation() {
     return operation;
   }
 
-  public void setOperation(int operation) {
+  public void setOperation(Integer operation) {
     this.operation = operation;
   }
 
